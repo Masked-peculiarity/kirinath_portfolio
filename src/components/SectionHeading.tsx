@@ -41,14 +41,25 @@ export default function SectionHeading({ num, lines }: { num: string; lines: str
 
       {/* title + subtitle sit on top */}
       <div className="relative z-10">
-        <h2 className="font-heading !text-4xl font-bold uppercase leading-[0.95] md:text-6xl">
-          {lines.map((l, i) => (
+        <motion.h2
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: "some" }}
+          variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
+          className="font-heading text-4xl font-bold uppercase leading-[0.95] md:text-4xl"
+        >
+          {lines.map((l) => (
             <span key={l} className="block overflow-hidden pb-1">
-              <motion.span className="block" initial={{ y: "110%" }} whileInView={{ y: 0 }}
-                viewport={{ once: true }} transition={{ duration: 0.7, delay: i * 0.12, ease }}>{l}</motion.span>
+              <motion.span
+                className="block"
+                variants={{ hidden: { y: "110%" }, show: { y: 0 } }}
+                transition={{ duration: 0.7, ease }}
+              >
+                {l}
+              </motion.span>
             </span>
           ))}
-        </h2>
+        </motion.h2>
       </div>
     </div>
   );
