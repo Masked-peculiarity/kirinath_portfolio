@@ -27,12 +27,13 @@ export default function Hero({ dark }: { dark: boolean }) {
           className="font-heading text-6xl font-bold uppercase leading-[0.9] md:text-8xl">
           Hey, I'm<br />Kirinath
         </motion.h1>
-        <div className="mt-6 h-12 overflow-hidden font-heading text-2xl font-bold md:text-3xl">
-          <AnimatePresence mode="wait">
-            <motion.span key={roles[i]} className="inline-block rounded-md border-[3px] border-ink bg-brand px-3 text-white"
-              initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -30, opacity: 0 }} transition={{ duration: 0.35 }}>
+        <div className="mt-6 h-12 overflow-hidden font-heading text-lg font-bold sm:text-2xl md:h-14 md:text-3xl">
+        <AnimatePresence mode="wait">
+           <motion.span key={roles[i]}
+                  className="inline-block whitespace-nowrap rounded-md border-[3px] border-ink bg-brand px-3 py-0.5 text-white dark:text-[#171717]"
+                  initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -30, opacity: 0 }} transition={{ duration: 0.35 }}>
               {roles[i]}
-            </motion.span>
+           </motion.span>
           </AnimatePresence>
         </div>
         <p className="mt-6 font-heading text-xl font-medium">Building Systems. Solving Problems.</p>
