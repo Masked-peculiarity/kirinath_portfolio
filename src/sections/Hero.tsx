@@ -39,7 +39,7 @@ export default function Hero({ dark }: { dark: boolean }) {
         <p className="mt-2 max-w-md text-muted">Still learning. Always building. Open for internships and cool collabs.</p>
         <div className="mt-8 flex flex-wrap gap-4">
           <a href="#projects" className="nb-btn bg-brand text-white">Explore work</a>
-          <a href="/resume.pdf" target="_blank" rel="noreferrer" className="nb-btn bg-card"><FileText size={16} /> Resume</a>
+          <a href="/resume_sde_01.pdf" target="_blank" rel="noreferrer" className="nb-btn bg-card"><FileText size={16} /> Resume</a>
         </div>
       </div>
 
